@@ -3,7 +3,7 @@
 ## Miembros:
 **CEO:** Adrián López Fouz
 
-**UX:**  
+**UX:**  Belén Varela Barca
 
 **Social Media/APIs:**
 
