@@ -12,7 +12,7 @@
 **Sensórica, geolocalización/herramientas externas:** Adrián López Martínez (@adrilpz13)
 
 ## Descripción:
-La práctica consistirá en el estudio del sensor OBD para el análisis de los parámetros de un vehículo.
+La práctica consistirá en el estudio del sensor OBD para el análisis de los parámetros de un vehículo, así como el tratamiento y muestra de sus datos, junto a otros obtenidos por medio del dispositivo Android en el que funcionará la aplicación.
 
 ### Objetivo:
 Personas en edad de conducción, con unos mínimos conocimientos de motor y tecnología.
