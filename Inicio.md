@@ -5,7 +5,7 @@
 
 **UX:**  Belén Varela Barca (@belenVarela)
 
-**Social Media/APIs:** 
+**Social Media/APIs:** David Lago Solla (@davidlag)
 
 **Sensórica, geolocalización/herramientas externas:** Jorge López Seijas (@Jorginho211)
 
