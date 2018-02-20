@@ -11,13 +11,13 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 **Descargas:** 1.000.000 - 5.000.000
 
 **Funcionalidades:**
-* Visualización de parámetros en tiempo real
-* Permite configurar el dashboard (posicionamiento de elementos, redimensionado, añadir elementos, etc.)
+* Visualización de parámetros en tiempo real.
+* Permite configurar el dashboard (posicionamiento de elementos, redimensionado, añadir elementos, etc).
 * Ver códigos de error y dar una descripción de ellos.
 * Mapa, para fijar rutas.
-* Instalar nuevos plugin en la App, para ampliar la funcionalidad, o obtener parámetros de marcas y modelos concretos.
-* Graficar todos los resultados obtenidos de los datos anteriores.
-* Mostra nunha sección todos los parámetros que el coche soporta.
+* Instalar nuevos plugin en la aplicación para ampliar la funcionalidad, o obtener parámetros de marcas y modelos concretos.
+* Representar todos los resultados obtenidos de los datos anteriores.
+* Mostrar en una sección todos los parámetros que el coche soporta.
 
 **Resumen:**
 
@@ -25,34 +25,50 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 
 
 ## OBD Fusion
-**Tipo:** 
+**Tipo:** Premium 
 
-**Puntuación:** 
+**Puntuación:** 4,1 (840 opiniones)
 
-**Descargas:** 
+**Descargas:** 10.000 - 50.000
 
 **Funcionalidades:**
-* F1
-* F2
-* F3
+* Mostrar parametros en tiempo real.
+* Trazar los parámetros del vehículo en un mapa en tiempo real usando el GPS.
+* Leer y borrar los códigos de error.
+* Exportar a CSV los parámetros registrados.
+* Mostrar gráficos de los parámetros registrados.
+* Informes de diagnóstico del vehículo que pueden ser guardados o enviados por email.
+* Permite introducir nuevos código (PIDs) por el propio usuario para obtener los parámetros de su modelo de coche concreto.
+* Configuración de las unidades de medida para los diferentes parámetros.
+* Representar todos los resultados obtenidos de los datos anteriores.
 
 **Resumen:**
 
 **Capturas:**
 
 ## DashCommand
-**Tipo:** 
+**Tipo:** Gratuito
 
-**Puntuación:** 
+**Puntuación:** 4,1 (13492 opiniones)
 
-**Descargas:** 
+**Descargas:** 1.000.000
 
 **Funcionalidades:**
-* F1
-* F2
-* F3
+* Soporte de varios interfaces hardware (ELM(OBD, PLX…), GoPoint(BT1A).
+* Añadir vehículo (año(1999-act), marca (solo soporta algunas), modelo y tipo.
+* Necesario introducir “Engine Displacement”.
+* DashBoard con múltiples parámetros para ver instantáneamente, utilizando un formato similar al cuadro de mandos de un coche. Distribución en velocidad, combustible, “medias generales”, motor y marchas.
+* Medidores en forma reloj para muestra rápida de datos.
+* Medidor de rendimiento del coche, con posibilidad de comprobar más resultados y compartirlo con amigos.
+* Muestra de resultados en modo cuadrícula.
+* Diagnóstico de problemas del coche en modo lista.
+* Posibilidad de incluir diferentes tipos de vehículos e ir seleccionando uno u otro dependiendo.
+* “Plataforma deslizable” que mide diferentes parámetros con los sensores del coche, desde aceleración y freno hasta fuerzas G laterales, etc.
+* Inclinómetro que comprueba la inclinación en dos ejes (pitch y roll).
+* “Race track” que registra la posición en la que se encuentra y crea un “camino recorrido”
+* Diferentes opciones para controlar todo lo anterior, activar sensores, conectar al dispositivo del coche, etc.
 
-**Resumen:**
+**Resumen:** Aplicación muy generalista, que permite configuración de varios perfiles de vehículos, y la observación de los parámetros del mismo, así como almacena ciertos parámetros para mostrar resúmenes y alguna conclusión. La muestra de datos se hace por medio de indicadores similares a los de un vehículo, no muy acorde con el estilo de una aplicación android. Uso de diversos sensores del móvil para añadir profundidad a los cálculos.
 
 **Capturas:**
 
