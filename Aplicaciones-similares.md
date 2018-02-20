@@ -1,1 +1,0 @@
-Entrega 2 - Capturas de pantalla y funcionalidades de aplicaciones similares
