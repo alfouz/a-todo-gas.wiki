@@ -89,16 +89,24 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 **Capturas:**
 
 ## BeYourCar
-**Tipo:** 
+**Tipo:** Gratuita pero requiere un aparato OBD propio para algunas funcionalidades.
 
-**Puntuación:** 
+**Puntuación:** 3,4 (46 opiniones)
 
-**Descargas:** 
+**Descargas:** 5.000-10.000
 
 **Funcionalidades:**
-* F1
-* F2
-* F3
+* Gestión de multas
+* Consumo medio
+* Almacenamiento de documentos del coche
+* Comparador de gasolineras
+* Visualización de los mecánicos más cercanos
+* Diagnóstico del vehículo
+* Localizador del vehículo
+* Alarmas personalizadas sobre el estado del vehículo, caducidad del seguro, próximas revisiones…
+* Información en tiempo real (velocidad, RPM, batería, temperatura…)
+* Asesoramiento Técnico y Pericial
+
 
 **Resumen:**
 
