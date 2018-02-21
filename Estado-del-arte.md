@@ -135,7 +135,7 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 
 **Resumen:** Aplicación de uso poco extendido posiblemente debido al alto coste anual que supone el uso de sus servicios (en torno a los 130€). Destaca la posibilidad de monitorizar una flota de coches, la existencia de una versión para escritorio, la posibilidad de avisar a terceros en caso de accidente y el aspecto "competitivo" de la misma. Otro de sus puntos fuertes se encuentra en la interfaz, no especialmente intuitiva pero si agradable visualmente.
 
-**Capturas:**
+**Capturas:** ![Talkycar1](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar1.png)![Talkycar2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar2.png)![Talkycar3](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar3.png)
 
 ## OBD Boy
 **Tipo:** 
