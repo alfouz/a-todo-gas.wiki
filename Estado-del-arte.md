@@ -167,6 +167,7 @@ Aplicación muy concreta que se centra en leer parámetros del OBD, sin ningún 
 * Como última funcionalidad a comentar, cabe mencionar que permite realizar una comprobación de los PIDs soportados por la aplicación y el coche del usuario
 
 **Resumen:**
+Aplicación muy simple que ofrece diferentes métricas mediante datos numéricos. Una de sus principales características es el tratamiento de los códigos de error, proporcionando información para cada uno de ellos, además de ofrecer opciones de como solucionarlos. Finalmente, dispone de una consola mediante la cual introducir los comandos deseados para enviar al coche y una herramienta para comprobar que comandos son compatibles con un coche en concreto.
 
 **Capturas:**
 
@@ -190,6 +191,8 @@ Aplicación muy concreta que se centra en leer parámetros del OBD, sin ningún 
 
 **Resumen:**
 
+Esta aplicación destaca por su gran información sobre el consumo de combustible del coche en cada viaje. Permitirá tener presentes las métricas mas habituales sobre consumo y poder configurar diferentes parámetros con los que poder realizar cálculos de gasto para cada viaje. Cuenta con una herramienta para poder planificar viajes. En cuanto a las métricas y su presentación, cabe destacar su sencillez y, en algunos casos, su factor de desinformación, debido a su presentación.
+
 **Capturas:**
 
 ![HobDrive](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/hobdrive/hobdrive.png)
@@ -209,6 +212,7 @@ Aplicación muy concreta que se centra en leer parámetros del OBD, sin ningún 
 
 **Resumen:**
 
+La característica más importante y destacable de este aplicación es su gran capacidad de configuración en función del coche que posea el usuario, permitiendo elegir tanto la marca, como el modelo y el tipo de combustible. Posee una base de datos con una amplia variedad de marcas de vehículos. En cuanto a las estadísticas mostradas, cabe comentar la visibilidad de las mismas y la eficacia con la que muestran información, encontrando apenas casos en los que la información no sea útil. Se trata de una aplicación muy completa en lo referente a captura de datos en tiempo real. Como punto final, mencionar que permite realizar diversas pruebas en busca de errores.
 **Capturas:**
 
 ![IOBD2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/iOBD2/iOBD2.png)
