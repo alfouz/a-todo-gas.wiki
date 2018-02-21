@@ -89,7 +89,7 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 **Capturas:**
 
 ## BeYourCar
-**Tipo:** Gratuita pero requiere un aparato OBD propio para algunas funcionalidades
+**Tipo:** Gratuita (requiere un aparato OBD propio para algunas funcionalidades)
 
 **Puntuación:** 3,4 (46 opiniones)
 
