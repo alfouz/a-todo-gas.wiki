@@ -23,6 +23,8 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 
 **Capturas:**
 
+![Torque](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/torquepro/torquepro.png)
+
 
 ## OBD Fusion
 **Tipo:** Premium 
@@ -46,8 +48,11 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 
 **Capturas:**
 
+![OBD Fusion](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdfusion/obdfusion.png)
+![OBDFusion 2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdfusion/obdfusion2.png)
+
 ## DashCommand
-**Tipo:** Gratuito
+**Tipo:** Gratuita (Modo Premium disponible que añade alguna funcionalidad)
 
 **Puntuación:** 4,1 (13492 opiniones)
 
@@ -72,21 +77,27 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 
 **Capturas:**
 
+![DashCommand](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/dashcommand/dashcommand.png)
+
 ## OBD Arny
-**Tipo:** 
+**Tipo:** Gratuita (Modo Premium disponible que añade alguna funcionalidad)
 
-**Puntuación:** 
+**Puntuación:** 4,6 (4412 opiniones)
 
-**Descargas:** 
+**Descargas:** 100.000
 
 **Funcionalidades:**
-* F1
-* F2
-* F3
+* Tiene un modo “demostración” con el que permite ver datos ficticios para comprobar las funcionalidades.
+* Lee la información del vehículo poco a poco a partir de todos los sensores del coche y va creando una lista con las cosas buenas y malas, ilustrándolas con un icono verde o uno rojo, un título y una descripción.
+* Permite leer parámetros estáticos del vehículo o parámetros en vivo y los muestra ordenados.
+* Separa los datos en diferentes categorías, datos estáticos, errores, situación actual del vehículo y datos en vivo de conducción.
 
 **Resumen:**
+Aplicación muy concreta que se centra en leer parámetros del OBD, sin ningún tipo de especialización por coche, sencillamente se limita a separar los parámetros en “secciones” y a clasificarlos en diferentes listas. Tecnológicamente se reduce a un menú de botones donde cada uno enlaza con una pantalla donde, tras conectar el móvil con el vehículo, muestra un conjunto de parámetros en una lista básica de Android. No ofrece ninguna conclusión, simplemente es un expositor de datos.
 
 **Capturas:**
+
+![OBDArny](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdarny/obdarny.png)
 
 ## BeYourCar
 **Tipo:** Gratuita (requiere un aparato OBD propio para algunas funcionalidades)
@@ -142,67 +153,102 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 ![TalkyCar1](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar1.png)![TalkyCar2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar2.png)![TalkyCar3](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar3.png)![TalkyCar4](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/TalkyCar4.png)
 
 ## OBD Boy
-**Tipo:** 
+**Tipo:** Gratuita
 
-**Puntuación:** 
+**Puntuación:** 3.6 (77 opiniones)
 
-**Descargas:** 
+**Descargas:**  50.000-100.000
 
 **Funcionalidades:**
-* F1
-* F2
-* F3
+* Funcionalidad de indicadores en función de los datos recibidos a través del dispositivo. Lamentablemente no ofrece muchos indicadores y su formato es muy básico.
+* Permite leer los códigos recibidos para poder realizar un diagnóstico proporcionando información acerca de cada código.
+* Ofrece una opción de “consola” la cual permitirá enviar comandos para realizar múltiples acciones. Además, incluye algunos comandos predefinidos básicos.
+* Como última funcionalidad a comentar, cabe mencionar que permite realizar una comprobación de los PIDs soportados por la aplicación y el coche del usuario
 
 **Resumen:**
 
 **Capturas:**
+
+![OBD Boy](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdboy/obdboy.png)
 
 ## HobDrive OBD2
-**Tipo:** 
+**Tipo:** Gratuita y de pago por 11 € en Play Store.
 
-**Puntuación:** 
+**Puntuación:** 3.7 (164 opiniones)
 
-**Descargas:** 
+**Descargas:** 10.000-50.000
 
 **Funcionalidades:**
-* F1
-* F2
-* F3
+* Pantalla principal en la que se muestran diferentes indicadores interesantes: tiempo trayecto, combustible consumido(litros/hora), consumo a los 100km, velocidad media y actual, distancia recorrida…
+* Incluye detalles del consumo de combustible, dejando opciones al usuario de introducir valores tipo como el coste actual del mismo.
+* Ofrece información sobre el tanque de combustible.
+* Permite organizar los viajes para obtener las estadísticas una vez terminado cada uno de ellos.
+* Aplicación personalizable para ciertas características del coche tales como tamaño del depósito o el precio del combustible.
+* Ofrece diferentes pantallas en las que muestra información interesante para el usuario: función de gps (lat, lon, alt, dire…), diagnósticos, sensórica (tiempos de marchas, flujo combustible, carga motor…)
+
 
 **Resumen:**
 
 **Capturas:**
+
+![HobDrive](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/hotdrive/hotdrive.png)
 
 ## IOBD2
-**Tipo:** 
+**Tipo:** Gratuita
 
-**Puntuación:** 
+**Puntuación:** 3.4 (1747 opiniones)
 
-**Descargas:** 
+**Descargas:** 100.000-500.000
 
 **Funcionalidades:**
-* F1
-* F2
-* F3
+* Aplicación totalmente configurable: permite elegir entre múltiples modelos de coches, así como su año de fabricación, tipo de combustible e incluso poder elegir el tipo de OBD utilizado.
+* La aplicación ofrece una funcionalidad de dashboard que mostrará diferentes métricas sobre el motor, la velocidad actual…
+* Permite mostrar en pantalla los cursores de revoluciones y velocidad del coche.
+* La herramienta de diagnóstico permite estudiar los diferentes códigos de errores que se reciban del dispositivo. Además, permitirá obtener gráficas de diferentes métricas interesantes como el voltaje actual.
 
 **Resumen:**
 
 **Capturas:**
+
+![IOBD2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/iOBD2/iOBD2.png)
 
 ## Volkswagen Connect
-**Tipo:** 
+**Tipo:** Gratuita (Para clientes de Volkswagen)
 
-**Puntuación:** 
+**Puntuación:** -
 
-**Descargas:** 
+**Descargas:** -
 
 **Funcionalidades:**
-* F1
-* F2
-* F3
+* Muestra diferentes datos del coche, así como algunas de sus características.
+* Almacena los viajes hechos por el coche ordenados cronológicamente y su información asociada (parámetros del coche, estadísticas del trayecto, etc)
+* Puntuación asociada al modo de conducción, tanto actual como histórico.
+* Ofrece retos para mejorar como conductor y obtener puntos de conducción, agrupados en diferentes categorías.
+* Si se desea introducir manualmente, la aplicación realiza un registro de cada uno de los repostajes y un histórico de los mismos.
+* Registra diversas estadísticas y permite comprobarlas, ordenadas por tipo y periodos de tiempo.
+* Distribución de conducción en horas del día, así como porcentajes medios sobre distintas características de conducción.
+* Lista talleres Volkswagen más cercanas.
+* Realiza llamadas de auxilio para contacto y asistencia en carretera.
+* Localiza el aparcamiento del vehículo.
 
 **Resumen:**
 
 **Capturas:**
+
+![VMConnect1](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/1.Menu.jpeg)
+![VMConnect2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/2.1.Viajes.jpeg)
+![VMConnect3](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/2.2.Viajes.jpeg)
+![VMConnect4](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/2.3.Viajes.jpeg)
+![VMConnect5](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/3.1.Puntuaciones.jpeg)
+![VMConnect6](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/3.2.Puntuaciones.jpeg)
+![VMConnect7](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/4.Desafios.jpeg)
+![VMConnect8](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/5.1.MiVolkwagen.jpeg)
+![VMConnect9](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/5.2.MiVolkswagen.jpeg)
+![VMConnect10](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/6.1.Estadisticas.jpeg)
+![VMConnect11](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/6.2.Estadisticas.jpeg)
+![VMConnect12](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/6.3.Estadisticas.jpeg)
+![VMConnect13](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/6.4.Estadisticas.jpeg)
+![VMConnect14](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/6.5.Estadisticas.jpeg)
+![VMConnect15](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/vmconnect/7.GestionRepostaje.jpeg)
 
 # Conclusiones
