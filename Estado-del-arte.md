@@ -89,40 +89,49 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 **Capturas:**
 
 ## BeYourCar
-**Tipo:** Gratuita pero requiere un aparato OBD propio para algunas funcionalidades.
+**Tipo:** Gratuita pero requiere un aparato OBD propio para algunas funcionalidades
 
 **Puntuación:** 3,4 (46 opiniones)
 
 **Descargas:** 5.000-10.000
 
 **Funcionalidades:**
-* Gestión de multas
-* Consumo medio
-* Almacenamiento de documentos del coche
-* Comparador de gasolineras
-* Visualización de los mecánicos más cercanos
-* Diagnóstico del vehículo
-* Localizador del vehículo
+* Gestión de multas.
+* Información sobre consumo medio.
+* Almacenamiento de documentos del coche.
+* Comparador de gasolineras.
+* Visualización de los mecánicos más cercanos.
+* Diagnóstico del vehículo.
+* Localizador del vehículo.
 * Alarmas personalizadas sobre el estado del vehículo, caducidad del seguro, próximas revisiones…
-* Información en tiempo real (velocidad, RPM, batería, temperatura…)
-* Asesoramiento Técnico y Pericial
-
+* Información en tiempo real (velocidad, RPM, batería, temperatura…).
+* Asesoramiento Técnico y Pericial.
 
 **Resumen:**
 
 **Capturas:**
 
 ## TalkyCar
-**Tipo:** 
+**Tipo:** Premium (pago anual)
 
-**Puntuación:** 
+**Puntuación:** 4,6 (20 opiniones)
 
-**Descargas:** 
+**Descargas:** 100-500
 
 **Funcionalidades:**
-* F1
-* F2
-* F3
+* Dispone de una versión de escritorio.
+* Diagnóstico del vehículo (comprobación de los sistemas de ordenador, transmisión, batería, carrocería y chasis).
+* Registro del estilo de conducción (acelerones, frenazos bruscos, revoluciones, velocidad…).
+* Consejos para reducir el consumo de combustible y mejorar la seguridad.
+* Comparador de gasolineras.
+* Visualización de puntos de ITV y mecánicos cercanos.
+* Tiempo meteorológico.
+* Registro de todos los trayectos realizados en el coche (hora, distancia, consumo...) tanto si han sido realizados por uno mismo como por un familiar.
+* Localización del vehículo.
+* Detección de accidentes y aviso a los servicios de emergencia y/o familiares.
+* Perfil clínico para mejorar la asistencia médica (grupo sanguíneo, alergias, medicación, enfermedades...).
+* También está disponible para la gestión de flotas de vehículos para empresas.
+* Visualización de gráficas de barras semanales sobre el consumo (L/km), distancia (km), tiempo (min) o combustible(L).
 
 **Resumen:**
 
