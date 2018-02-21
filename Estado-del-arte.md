@@ -232,7 +232,7 @@ Aplicación muy concreta que se centra en leer parámetros del OBD, sin ningún 
 * Realiza llamadas de auxilio para contacto y asistencia en carretera.
 * Localiza el aparcamiento del vehículo.
 
-**Resumen:**
+**Resumen:** Aplicación que permite conocer datos importantes del coche en tiempo real (p.e. combustible o batería), y que proporciona funcionalidades interesantes como el seguimiento de distintos parámetros en cada uno de los viajes que se realizan con el coche, proporcionando unas estadísticas y unas comparativas entre el inicio y el final del trayecto. Además, también resulta innovadora la idea de proporcionar puntos de conducción a cada trayecto y permitir realizar desafíos de conducción de distintos tipos para ganar más de esos puntos y convertirse en "mejor conductor".
 
 **Capturas:**
 
