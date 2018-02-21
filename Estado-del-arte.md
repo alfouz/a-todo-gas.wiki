@@ -109,7 +109,9 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 
 **Resumen:** Aplicación de uso poco extendido que permite la gestión de un único coche. A diferencia de otras aplicaciones, destacan las funcionalidades asociadas a la gestión de documentos legales así como el asesoramiento técnico y pericial. No obstante, la mayor diferenciación respecto a sus competidores reside en el uso de una interfaz limpia e intuitiva.
 
-**Capturas:** ![BeYourCar](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/beyourcar/BeYourCar.png)
+**Capturas:** 
+
+![BeYourCar1](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/beyourcar/BeYourCar1.png)![BeYourCar2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/beyourcar/BeYourCar2.png)![BeYourCar3](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/beyourcar/BeYourCar3.png)![BeYourCar4](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/beyourcar/BeYourCar4.png)
 
 ## TalkyCar
 **Tipo:** Premium (pago anual)
@@ -135,7 +137,9 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 
 **Resumen:** Aplicación de uso poco extendido posiblemente debido al alto coste anual que supone el uso de sus servicios (en torno a los 130€). Destaca la posibilidad de monitorizar una flota de coches, la existencia de una versión para escritorio, la posibilidad de avisar a terceros en caso de accidente y el aspecto "competitivo" de la misma. Otro de sus puntos fuertes se encuentra en la interfaz, no especialmente intuitiva pero si agradable visualmente.
 
-**Capturas:** ![Talkycar1](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar1.png)![Talkycar2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar2.png)![Talkycar3](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar3.png)
+**Capturas:** 
+
+![Talkycar1](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar1.png)![Talkycar2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar2.png)![Talkycar3](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar3.png)
 
 ## OBD Boy
 **Tipo:** 
