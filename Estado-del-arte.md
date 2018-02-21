@@ -18,8 +18,9 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 * Instalar nuevos plugin en la aplicación para ampliar la funcionalidad, o obtener parámetros de marcas y modelos concretos.
 * Representar todos los resultados obtenidos de los datos anteriores.
 * Mostrar en una sección todos los parámetros que el coche soporta.
+* Enviar información en CSV / KML por correo electrónico. 
 
-**Resumen:**
+**Resumen:** La aplicación muestra los parámetros esenciales que se pueden extraer a través del dispositivo OBD, informando de los datos en tiempo real, posibles código de error o fallas del vehiculo. Ademas permite usar los sensores del dispositivo Android para la gestion de la ubicación y rutas, acelerometro, etc. Por otra parte da la posibilidad de personalizar los dashboard e instalar plugins para aumentar la funcionalidad y la compatibilidad con otros vehiculos usando codigos de OBD privados de las propias marcas.
 
 **Capturas:**
 
@@ -44,7 +45,7 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 * Configuración de las unidades de medida para los diferentes parámetros.
 * Representar todos los resultados obtenidos de los datos anteriores.
 
-**Resumen:**
+**Resumen:** En general esta aplicación permite como la anterior, mostrar los parámetros en tiempo real ademas de representar los datos en gráficos o incluso sobre un mapa de ruta, usando el GPS para determinar el punto de la medición. Da también la posiblidad de generar informenes de diagnóstico para ser enviados por email, introducir  nuevos PIDs propietarios del vehiculo, etc.
 
 **Capturas:**
 
