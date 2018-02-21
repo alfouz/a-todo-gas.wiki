@@ -109,7 +109,7 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 
 **Resumen:** Aplicación de uso poco extendido que permite la gestión de un único coche. A diferencia de otras aplicaciones, destacan las funcionalidades asociadas a la gestión de documentos legales así como el asesoramiento técnico y pericial. No obstante, la mayor diferenciación respecto a sus competidores reside en el uso de una interfaz limpia e intuitiva.
 
-**Capturas:**[https://github.com/alfouz/a-todo-gas/tree/master/doc/stateoftheart/beyourcar](imágenes)
+**Capturas:** ![BeYourCar](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/beyourcar/BeYourCar.png)
 
 ## TalkyCar
 **Tipo:** Premium (pago anual)
