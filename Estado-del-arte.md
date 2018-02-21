@@ -139,7 +139,7 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 
 **Capturas:** 
 
-![Talkycar1](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar1.png)![Talkycar2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar2.png)![Talkycar3](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar3.png)
+![TalkyCar1](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar1.png)![TalkyCar2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar2.png)![TalkyCar3](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/talkycar3.png)![TalkyCar4](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/talkycar/TalkyCar4.png)
 
 ## OBD Boy
 **Tipo:** 
