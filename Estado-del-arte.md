@@ -213,6 +213,7 @@ Esta aplicación destaca por su gran información sobre el consumo de combustibl
 **Resumen:**
 
 La característica más importante y destacable de este aplicación es su gran capacidad de configuración en función del coche que posea el usuario, permitiendo elegir tanto la marca, como el modelo y el tipo de combustible. Posee una base de datos con una amplia variedad de marcas de vehículos. En cuanto a las estadísticas mostradas, cabe comentar la visibilidad de las mismas y la eficacia con la que muestran información, encontrando apenas casos en los que la información no sea útil. Se trata de una aplicación muy completa en lo referente a captura de datos en tiempo real. Como punto final, mencionar que permite realizar diversas pruebas en busca de errores.
+
 **Capturas:**
 
 ![IOBD2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/iOBD2/iOBD2.png)
