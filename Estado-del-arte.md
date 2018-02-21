@@ -216,9 +216,9 @@ Aplicación muy concreta que se centra en leer parámetros del OBD, sin ningún 
 ## Volkswagen Connect
 **Tipo:** Gratuita (Para clientes de Volkswagen)
 
-**Puntuación:** -
+**Puntuación:** 4.0 (1701 opiniones)
 
-**Descargas:** -
+**Descargas:** 100.000 - 500.000
 
 **Funcionalidades:**
 * Muestra diferentes datos del coche, así como algunas de sus características.
