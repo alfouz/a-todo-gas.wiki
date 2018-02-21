@@ -133,7 +133,7 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 * También está disponible para la gestión de flotas de vehículos para empresas.
 * Visualización de gráficas de barras semanales sobre el consumo (L/km), distancia (km), tiempo (min) o combustible(L).
 
-**Resumen:**
+**Resumen:** Aplicación de uso poco extendido posiblemente debido al alto coste anual que supone el uso de sus servicios (en torno a los 130€). Destaca la posibilidad de monitorizar una flota de coches, la existencia de una versión para escritorio, la posibilidad de avisar a terceros en caso de accidente y el aspecto "competitivo" de la misma. Otro de sus puntos fuertes se encuentra en la interfaz, no especialmente intuitiva pero si agradable visualmente.
 
 **Capturas:**
 
