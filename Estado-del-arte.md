@@ -24,7 +24,10 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 
 **Capturas:**
 
-![Torque](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/torquepro/torquepro.png)
+![TorquePro1](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/torquepro/Torque%20Pro1.png)
+![TorquePro2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/torquepro/Torque%20Pro2.png)
+![TorquePro3](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/torquepro/Torque%20Pro3.png)
+![TorquePro4](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/torquepro/Torque%20Pro4.png)
 
 
 ## OBD Fusion
@@ -49,8 +52,11 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 
 **Capturas:**
 
-![OBD Fusion](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdfusion/obdfusion.png)
-![OBDFusion 2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdfusion/obdfusion2.png)
+![OBDFusion1](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdfusion/obdfusion1.png)
+![OBDFusion2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdfusion/obdfusion2.png)
+![OBDFusion3](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdfusion/obdfusion3.png)
+![OBDFusion4](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdfusion/obdfusion4.png)
+![OBDFusion5](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdfusion/obdfusion5.png)
 
 ## DashCommand
 **Tipo:** Gratuita (Modo Premium disponible que añade alguna funcionalidad)
@@ -78,7 +84,10 @@ Para el estudio de esta aplicación se tuvieron en cuenta diez aplicaciones dife
 
 **Capturas:**
 
-![DashCommand](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/dashcommand/dashcommand.png)
+![DashCommand1](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/dashcommand/DashCommand1.png)
+![DashCommand2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/dashcommand/DashCommand2.png)
+![DashCommand3](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/dashcommand/DashCommand3.png)
+![DashCommand4](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/dashcommand/DashCommand4.png)
 
 ## OBD Arny
 **Tipo:** Gratuita (Modo Premium disponible que añade alguna funcionalidad)
@@ -98,7 +107,10 @@ Aplicación muy concreta que se centra en leer parámetros del OBD, sin ningún 
 
 **Capturas:**
 
-![OBDArny](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdarny/obdarny.png)
+![OBDArny1](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdarny/ObdArny1.png)
+![OBDArny2](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdarny/ObdArny2.png)
+![OBDArny3](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdarny/ObdArny3.png)
+![OBDArny4](https://github.com/alfouz/a-todo-gas/blob/master/doc/stateoftheart/obdarny/ObdArny4.png)
 
 ## BeYourCar
 **Tipo:** Gratuita (requiere un aparato OBD propio para algunas funcionalidades)
