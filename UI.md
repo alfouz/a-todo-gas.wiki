@@ -5,7 +5,7 @@
 ![DemoManual3](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-Manual-3-LocalizacionDiagnostico.png)
 ![DemoManual4](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-Manual-4-DiagnosticoHistorial.png)
 ![DemoManual5](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-Manual-5-HistorialPerfil.png)
-![DemoManual6](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-Manual-6-PerfilAjustesl.png)
+![DemoManual6](https://github.com/alfouz/a-todo-gas/blob/master/doc/uiUI-Manual-6-PerfilAjustesl.png)
 
 # Pantallas prototipadas
 
@@ -18,4 +18,7 @@
 
 # Demostración funcional
 
+ [Enlace a Marvel](https://marvelapp.com/307iief)
+
 ![Demostración Funcional](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/atodogas-demo.gif)
+
