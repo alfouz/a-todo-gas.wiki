@@ -28,3 +28,4 @@
 ![Historial](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-AndroidStudio-Historial.png)
 ![Ajustes](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-AndroidStudio-Ajustes.PNG)
 ![Diagnostico](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-AndroidStudio-Diagnostico.png)
+![Perfil](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-AndroidStudio-Perfil.png)
