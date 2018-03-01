@@ -25,4 +25,5 @@
 
 # Implementación inicial
 
-
+![Historial](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-AndroidStudio-Historial.png)
+![Ajustes](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-AndroidStudio-Ajustes.PNG)
