@@ -22,3 +22,7 @@
 
 ![Demostración Funcional](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/atodogas-demo.gif)
 
+
+# Implementación inicial
+
+
