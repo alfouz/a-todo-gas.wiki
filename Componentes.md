@@ -63,10 +63,10 @@
 6. **Destroyed:** Destrucción de la actividad.
 
 ### Detalles Error Diagnóstico (resultados)
-1. **Created:** Inicio interfaz de usuario.
-2. **Started:** 
-3. **Resumed:** 
-4. **Paused:** 
+1. **Created:** Inicio interfaz de usuario. Obtener información del error recibido.
+2. **Started:** Obtención de datos del error desde el almacenamiento local.
+3. **Resumed:** Maquetado de la información del error en la pantalla.
+4. **Paused:** Mantener datos en memoria.
 5. **Stopped:** Descarte de recursos.
 6. **Destroyed:** Destrucción de la actividad.
 
@@ -79,10 +79,10 @@
 6. **Destroyed:** Destrucción de la actividad.
 
 ### Detalles Viaje Historial (viajes)
-1. **Created:** Inicio interfaz de usuario.
-2. **Started:** 
-3. **Resumed:** 
-4. **Paused:** 
+1. **Created:** Inicio interfaz de usuario. Obtener información del viaje recibido.
+2. **Started:** Obtención de los datos concretos del viaje seleccionado.
+3. **Resumed:** Maquetado de los datos en la pantalla.
+4. **Paused:** Mantener recursos en memoria.
 5. **Stopped:** Descarte de recursos.
 6. **Destroyed:** Destrucción de la actividad.
 
@@ -111,10 +111,10 @@
 6. **Destroyed:** Destrucción de la actividad.
 
 ### Detalles Logro Perfil (logros)
-1. **Created:** Inicio interfaz de usuario.
-2. **Started:** 
-3. **Resumed:** 
-4. **Paused:** 
+1. **Created:** Inicio interfaz de usuario. Recibir datos de logro seleccionado.
+2. **Started:** Obtener información sobre el logro recibido.
+3. **Resumed:** Maquetar en pantalla los datos del logro.
+4. **Paused:** Mantener la información en memoria.
 5. **Stopped:** Descarte de recursos.
 6. **Destroyed:** Destrucción de la actividad.
 
