@@ -63,12 +63,12 @@
 6. **Destroyed:** Destrucción de la actividad.
 
 ### Detalles Error Diagnóstico (resultados)
-1. **Created:** 
+1. **Created:** Inicio interfaz de usuario.
 2. **Started:** 
 3. **Resumed:** 
 4. **Paused:** 
-5. **Stopped:** 
-6. **Destroyed:** 
+5. **Stopped:** Descarte de recursos.
+6. **Destroyed:** Destrucción de la actividad.
 
 ### Historial (viajes)
 1. **Created:** Inicio interfaz de usuario.
@@ -79,12 +79,12 @@
 6. **Destroyed:** Destrucción de la actividad.
 
 ### Detalles Viaje Historial (viajes)
-1. **Created:** 
+1. **Created:** Inicio interfaz de usuario.
 2. **Started:** 
 3. **Resumed:** 
 4. **Paused:** 
-5. **Stopped:** 
-6. **Destroyed:** 
+5. **Stopped:** Descarte de recursos.
+6. **Destroyed:** Destrucción de la actividad.
 
 ### Historial (estadísticas)
 1. **Created:** Inicio interfaz de usuario.
@@ -111,12 +111,12 @@
 6. **Destroyed:** Destrucción de la actividad.
 
 ### Detalles Logro Perfil (logros)
-1. **Created:** 
+1. **Created:** Inicio interfaz de usuario.
 2. **Started:** 
 3. **Resumed:** 
 4. **Paused:** 
-5. **Stopped:** 
-6. **Destroyed:** 
+5. **Stopped:** Descarte de recursos.
+6. **Destroyed:** Destrucción de la actividad.
 
 ### Ajustes
 1. **Created:** Inicio interfaz de usuario.
