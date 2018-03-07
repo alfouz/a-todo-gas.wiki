@@ -62,6 +62,14 @@
 5. **Stopped:** Descarte de recursos.
 6. **Destroyed:** Destrucción de la actividad.
 
+### Detalles Error Diagnóstico (resultados)
+1. **Created:** 
+2. **Started:** 
+3. **Resumed:** 
+4. **Paused:** 
+5. **Stopped:** 
+6. **Destroyed:** 
+
 ### Historial (viajes)
 1. **Created:** Inicio interfaz de usuario.
 2. **Started:** Carga de los datos iniciales desde el almacenamiento local (o intenta desde remoto en caso de que no haya en local datos adecuados)
@@ -69,6 +77,14 @@
 4. **Paused:** Almacenamiento local de los datos actuales.
 5. **Stopped:** Descarte de recursos.
 6. **Destroyed:** Destrucción de la actividad.
+
+### Detalles Viaje Historial (viajes)
+1. **Created:** 
+2. **Started:** 
+3. **Resumed:** 
+4. **Paused:** 
+5. **Stopped:** 
+6. **Destroyed:** 
 
 ### Historial (estadísticas)
 1. **Created:** Inicio interfaz de usuario.
@@ -93,6 +109,14 @@
 4. **Paused:** Almacenamiento local de los datos actuales.
 5. **Stopped:** Descarte de recursos.
 6. **Destroyed:** Destrucción de la actividad.
+
+### Detalles Logro Perfil (logros)
+1. **Created:** 
+2. **Started:** 
+3. **Resumed:** 
+4. **Paused:** 
+5. **Stopped:** 
+6. **Destroyed:** 
 
 ### Ajustes
 1. **Created:** Inicio interfaz de usuario.
