@@ -9,7 +9,7 @@
 ### Autenticación
 1. **Created:** Inicio de la interfaz de usuario.
 2. **Started:** Comunicación con el servicio de autenticación de Google, si se está autenticado, comprobar si es la primera vez, si la es, ir a la actividad primera vez, si no ir a inicio, a no ser que haya un seguimiento en activo, en cuyo caso ir directamente a la actividad dashboard.
-3. **Resumed: ** -
+3. **Resumed:** -
 4. **Paused:** -
 5. **Stopped:** Descarte de recursos
 6. **Destroyed:** Destrucción de la actividad
