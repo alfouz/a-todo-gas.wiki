@@ -23,7 +23,7 @@
 6. **Destroyed:** Una vez se descartan los recursos (estado stopped), se procede a la destrucción de la actividad.
 
 ### Inicio
-1. **Created:** Se produce una vez el usuario se encuentra autenticado en la app bien por lanzamiento directo de la actividad _Autenticación_ o bien por el lanzamiento de la actividad _Primera vez_. Se inicia la interfaz de usuario, tanto de la actividad como la barra superior e inferior.
+1. **Created:** Se produce una vez el usuario se encuentra autenticado en la app bien por lanzamiento directo de la actividad _Autenticación_ o bien por el lanzamiento de la actividad _Primera vez_. Se inicia la interfaz de usuario, tanto de la actividad como de la barra superior e inferior.
 2. **Started:** Se cargan los últimos registros del almacenamiento local referentes a los datos a mostrar en la pantalla de inicio.
 3. **Resumed:** Se crea y mantiene una comunicación abierta con el servicio Bluetooth para poder mostrar en la interfaz el estado de la conexión con el OBD.
 4. **Paused:** Sucede o bien porque el usuario hace clic en _Conducir_ lanzando la actividad _Dashboard_ (en este caso se comparte con la actividad _Dashboard_ la comunicación abierta con el servicio Bluetooth) o bien porque el usuario abre el menú flotante de tres puntos (esquina derecha de la barra superior).
