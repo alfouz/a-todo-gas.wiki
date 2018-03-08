@@ -7,9 +7,9 @@
 ## Descripción de componentes
 
 ### Autenticación
-1. **Created:** Se produce tras la apertura de la app por parte del usuario. Se realiza la comunicación con el servicio de autenticación de Google para verificar si el usuario se encuentra autenticado. Si ya lo está, se destruye la actividad y se lanza la actividad _Inicio_, a no ser que haya un seguimiento en activo, en cuyo caso se lanza la actividad _Dashboard_.
-2. **Started:** Se realiza el inicio de la interfaz de usuario.
-3. **Resumed:** Maquetación de la interfaz.
+1. **Created:** Se produce tras la apertura de la app por parte del usuario. Se realiza la comunicación con el servicio de autenticación de Google para verificar si el usuario se encuentra autenticado. Si ya lo está, se destruye la actividad y se lanza la actividad _Inicio_ (a no ser que haya un seguimiento en activo, en cuyo caso se lanza la actividad _Dashboard_), si no lo está se realiza el inicio de la interfaz de usuario.
+2. **Started:** Maquetación de la interfaz.
+3. **Resumed:** -
 4. **Paused:** -
 5. **Stopped:** Se produce si el usuario ya se encuentra autenticado o, de no ser así, una vez el usuario hace clic en el botón de autenticación. Supone el descarte de los recursos.
 6. **Destroyed:** Una vez se descartan los recursos (estado stopped), se procede a la destrucción de la actividad.
