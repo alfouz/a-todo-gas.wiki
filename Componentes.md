@@ -7,20 +7,20 @@
 ## Descripción de componentes
 
 ### Autenticación
-1. **Created:** Inicio de la interfaz de usuario.
-2. **Started:** Comunicación con el servicio de autenticación de Google, si se está autenticado, comprobar si es la primera vez, si la es, ir a la actividad primera vez, si no ir a inicio, a no ser que haya un seguimiento en activo, en cuyo caso ir directamente a la actividad dashboard.
+1. **Created:** Se produce tras la apertura de la app por parte del usuario. Se realiza el inicio de la interfaz de usuario.
+2. **Started:** Se realiza la comunicación con el servicio de autenticación de Google para verificar si el usuario se encuentra autenticado. Si ya lo está, se destruye la actividad y se lanza la actividad de inicio, a no ser que haya un seguimiento en activo, en cuyo caso se lanza la actividad dashboard.
 3. **Resumed:** -
 4. **Paused:** -
-5. **Stopped:** Descarte de recursos
-6. **Destroyed:** Destrucción de la actividad
+5. **Stopped:** Se produce si el usuario ya se encuentra autenticado o, de no ser así, una vez el usuario hace clic en el botón de autenticación. Supone el descarte de los recursos.
+6. **Destroyed:** Una vez se descartan los recursos (estado stopped), se procede a la destrucción de la actividad.
 
 ### Primera vez
-1. **Created:** Comprobación si es la primera vez, si lo es, crear interfaz de usuario, si no, redirigir a inicio.
+1. **Created:** Se produce una vez el usuario se ha autenticado en la app. Se realiza la comprobación de si es la primera vez que se autentica, de serlo se crea la interfaz de usuario, si no, se destruye la actividad y se redirige a la actividad de inicio.
 2. **Started:** Carga de datos para selección de primera vez.
-3. **Resumed:** Incorporar datos seleccionados/de ejemplo al formulario actual.
-4. **Paused:** Mantener los datos seleccionados en almacenamiento.
-5. **Stopped:** Descartar datos almacenados del formulario.
-6. **Destroyed:** Destrucción de la actividad.
+3. **Resumed:** -
+4. **Paused:** -
+5. **Stopped:** Se produce una vez el usuario completa el formulario o hace clic en el botón de "saltar". Se descartan los recursos de la actividad.
+6. **Destroyed:** Una vez se descartan los recursos (estado stopped), se procede a la destrucción de la actividad.
 
 ### Inicio
 1. **Created:** Inicio de la interfaz de usuario, tanto de la aplicación como la barra superior/inferior.
