@@ -17,15 +17,15 @@
 ### Primera vez
 1. **Created:** Se produce una vez el usuario se ha autenticado en la app. Se realiza la comprobación de si es la primera vez que se autentica, de serlo se crea la interfaz de usuario, si no, se destruye la actividad y se redirige a la actividad _Inicio_.
 2. **Started:** Carga de datos para selección de primera vez.
-3. **Resumed:** -
+3. **Resumed:** Maquetación de los datos en la interfaz.
 4. **Paused:** -
 5. **Stopped:** Se produce una vez el usuario completa el formulario o hace clic en el botón de _Saltar_. Se descartan los recursos de la actividad.
 6. **Destroyed:** Una vez se descartan los recursos (estado stopped), se procede a la destrucción de la actividad.
 
 ### Inicio
 1. **Created:** Se produce una vez el usuario se encuentra autenticado en la app bien por lanzamiento directo de la actividad _Autenticación_ o bien por el lanzamiento de la actividad _Primera vez_. Se inicia la interfaz de usuario, tanto de la actividad como de la barra superior e inferior.
-2. **Started:** Se cargan los últimos registros del almacenamiento local referentes a los datos a mostrar en la pantalla de inicio.
-3. **Resumed:** Se crea y mantiene una comunicación abierta con el servicio Bluetooth para poder mostrar en la interfaz el estado de la conexión con el OBD.
+2. **Started:** Se cargan los últimos registros del almacenamiento local referentes a los datos a mostrar en la pantalla de inicio y se crea una comunicación con el servicio Bluetooth para poder mostrar en la interfaz el estado de la conexión con el OBD.
+3. **Resumed:** Maquetación de los datos en la interfaz.
 4. **Paused:** Sucede o bien porque el usuario hace clic en _Conducir_ lanzando la actividad _Dashboard_ (en este caso se comparte con la actividad _Dashboard_ la comunicación abierta con el servicio Bluetooth) o bien porque el usuario abre el menú flotante de tres puntos (esquina derecha de la barra superior).
 5. **Stopped:** Se produce cuando el usuario lanza una actividad diferente a _Dashboard_. Se descartan los recursos de la actividad.
 6. **Destroyed:** Una vez se descartan los recursos (estado stopped), se procede a la destrucción de la actividad.
