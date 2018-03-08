@@ -8,27 +8,27 @@
 
 ### Autenticación
 1. **Created:** Se produce tras la apertura de la app por parte del usuario. Se realiza el inicio de la interfaz de usuario.
-2. **Started:** Se realiza la comunicación con el servicio de autenticación de Google para verificar si el usuario se encuentra autenticado. Si ya lo está, se destruye la actividad y se lanza la actividad de inicio, a no ser que haya un seguimiento en activo, en cuyo caso se lanza la actividad dashboard.
+2. **Started:** Se realiza la comunicación con el servicio de autenticación de Google para verificar si el usuario se encuentra autenticado. Si ya lo está, se destruye la actividad y se lanza la actividad _Inicio_, a no ser que haya un seguimiento en activo, en cuyo caso se lanza la actividad _Dashboard_.
 3. **Resumed:** -
 4. **Paused:** -
 5. **Stopped:** Se produce si el usuario ya se encuentra autenticado o, de no ser así, una vez el usuario hace clic en el botón de autenticación. Supone el descarte de los recursos.
 6. **Destroyed:** Una vez se descartan los recursos (estado stopped), se procede a la destrucción de la actividad.
 
 ### Primera vez
-1. **Created:** Se produce una vez el usuario se ha autenticado en la app. Se realiza la comprobación de si es la primera vez que se autentica, de serlo se crea la interfaz de usuario, si no, se destruye la actividad y se redirige a la actividad de inicio.
+1. **Created:** Se produce una vez el usuario se ha autenticado en la app. Se realiza la comprobación de si es la primera vez que se autentica, de serlo se crea la interfaz de usuario, si no, se destruye la actividad y se redirige a la actividad _Inicio_.
 2. **Started:** Carga de datos para selección de primera vez.
 3. **Resumed:** -
 4. **Paused:** -
-5. **Stopped:** Se produce una vez el usuario completa el formulario o hace clic en el botón de "saltar". Se descartan los recursos de la actividad.
+5. **Stopped:** Se produce una vez el usuario completa el formulario o hace clic en el botón de _Saltar_. Se descartan los recursos de la actividad.
 6. **Destroyed:** Una vez se descartan los recursos (estado stopped), se procede a la destrucción de la actividad.
 
 ### Inicio
-1. **Created:** Inicio de la interfaz de usuario, tanto de la aplicación como la barra superior/inferior.
-2. **Started:** Comprobar comunicación con red y con dispositivo bluetooth, indicar en la interfaz si el dispositivo se está usando. Cargar los últimos elementos del almacenamiento local y mostrarlos en la pantalla.
-3. **Resumed:** Mantener  comunicación abierta con Bluetooth para mantener comprobada la conexión con el OBD.
-4. **Paused:** Liberar la interfaz Bluetooth.
-5. **Stopped:** Descarte de recursos.
-6. **Destroyed:** Destrucción de la actividad.
+1. **Created:** Se produce una vez el usuario se encuentra autenticado en la app bien por lanzamiento directo de la actividad _Autenticación_ o bien por el lanzamiento de la actividad _Primera vez_. Se inicia la interfaz de usuario, tanto de la actividad como la barra superior e inferior.
+2. **Started:** Se cargan los últimos registros del almacenamiento local referentes a los datos a mostrar en la pantalla de inicio.
+3. **Resumed:** Se crea y mantiene una comunicación abierta con el servicio Bluetooth para poder mostrar en la interfaz el estado de la conexión con el OBD.
+4. **Paused:** Sucede o bien porque el usuario hace clic en _Conducir_ lanzando la actividad _Dashboard_ (en este caso se comparte con la actividad _Dashboard_ la comunicación abierta con el servicio Bluetooth) o bien porque el usuario abre el menú flotante de tres puntos (esquina derecha de la barra superior).
+5. **Stopped:** Se produce cuando el usuario lanza una actividad diferente a _Dashboard_. Se descartan los recursos de la actividad.
+6. **Destroyed:** Una vez se descartan los recursos (estado stopped), se procede a la destrucción de la actividad.
 
 ### DashBoard
 1. **Created:** Inicio de la interfaz de usuario. Crear un servicio de seguimiento en segundo plano.
