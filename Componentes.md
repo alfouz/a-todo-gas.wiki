@@ -114,7 +114,7 @@
 5. **Stopped:** Se produce al cambiar de menú o de pestaña en la aplicación. Descarte de recursos.
 6. **Destroyed:** Destrucción de la actividad.
 
-* **Background:** AsyncTask para obtener los datos desde el servidor remoto o desde le propio dispositivo.
+* **Background:** AsyncTask para obtener los datos desde el servidor remoto o desde el propio dispositivo.
 
 ### Perfil (resumen)
 1. **Created:** Se produce al seleccionar el menú _Perfil_ en la barra inferior. Inicio interfaz de usuario.
