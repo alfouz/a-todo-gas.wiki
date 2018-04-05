@@ -15,6 +15,7 @@
 ![DemoPrototipo4](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-Marvell-4-DiagnosticoHistorial.PNG)
 ![DemoPrototipo5](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-Marvell-5-HistorialPerfil.PNG)
 ![DemoPrototipo6](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-Marvell-6-PerfilLogros.PNG)
+![DemoPrototipo7](https://github.com/alfouz/a-todo-gas/blob/master/doc/ui/UI-Marvell-7-Profile-Tablet.PNG)
 
 # Demostración funcional
 
