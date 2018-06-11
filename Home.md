@@ -25,8 +25,8 @@ Personas en edad de conducción, con unos mínimos conocimientos de motor y tecn
 ### Tareas:
 * Muestreo en un dispositivo Android de los datos en tiempo real.
 * Almacenamiento del histórico de datos y posibilitar la consulta de los mismos en el dispositivo.
-* Creación de propuestas para la optimización del consumo, desgaste del coche y conducción en general.
-* Comparativas entre usuarios por medio de interacciones sociales
+* Creación de propuestas para la optimización del consumo, desgaste del coche y conducción en general (Mejoras futuras).
+* Comparativas entre usuarios por medio de interacciones sociales (Mejoras futuras).
 * Posibilidad de obtener y comprobar los datos de conducción propios en rangos temporales, mostrando incrementos o decrementos de eficiencia, históricos de consumos, etc.
 
 ### Estructura del sistema:
